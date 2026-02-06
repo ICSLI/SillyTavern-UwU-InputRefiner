@@ -1,0 +1,13 @@
+{
+    "display_name": "UwU Input Refiner",
+    "loading_order": 103,
+    "requires": [],
+    "optional": [],
+    "generate_interceptor": "uwuInputRefiner_interceptGeneration",
+    "js": "index.js",
+    "css": "style.css",
+    "author": "SillyTavern Community",
+    "version": "1.0.0",
+    "homePage": "",
+    "description": "Refines user input via LLM for enhanced roleplay interaction"
+}
